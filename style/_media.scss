@@ -1,0 +1,164 @@
+// responsive
+@use "_mixins" as *;
+@use "_variables" as *;
+
+@mixin media-768px {
+  @media (max-width: 768px) {
+    .container {
+      width: min(520px, calc(100% - $space-3));
+    }
+
+    .header {
+      .header-inner {
+        padding: 2.3rem 0 $space-2;
+      }
+
+      .logo img {
+        height: 26px;
+      }
+
+      .nav {
+        gap: 1.55rem;
+        font-size: 0.85rem;
+      }
+    }
+
+    .hero {
+      background-image: url("../images/bg-curvy-mobile.svg");
+      background-size: 100% 190px;
+
+      .hero-inner {
+        padding: 0.5rem 0 9rem;
+      }
+
+      h1 {
+        font-size: 1.75rem;
+        margin-top: 2.2rem;
+        max-width: 360px;
+      }
+
+      p {
+        font-size: 0.95rem;
+        max-width: 360px;
+      }
+
+      .btn {
+        padding: $space-1 $space-4;
+      }
+    }
+
+    .features {
+      padding: 0 0 $space-2;
+
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: $space-5;
+      }
+
+      .feature {
+        max-width: 420px;
+
+        .feature-icon {
+          height: 72px;
+        }
+      }
+    }
+
+    .productive {
+      padding: 5.5rem 0 $space-2;
+
+      .productive-inner {
+        grid-template-columns: 1fr;
+        gap: $space-3;
+      }
+
+      .productive-content {
+        h2 {
+          font-size: 1.25rem;
+          max-width: none;
+        }
+      }
+    }
+
+    .testimonials {
+      padding: 6rem 0 6rem;
+
+      .testimonials-quotes {
+        left: 1.5rem;
+        top: 4.8rem;
+        font-size: $space-3;
+        z-index: -1;
+      }
+
+      .testimonials-grid {
+        grid-template-columns: 1fr;
+        gap: 1.6rem;
+      }
+
+      .testimonial {
+        padding: 1.9rem 1.55rem 1.5rem;
+      }
+    }
+
+    .cta {
+      .cta-wrap {
+        padding: 2.3rem 1.6rem;
+
+        h2 {
+          font-size: 1.25rem;
+        }
+
+        .cta-form {
+          flex-direction: column;
+          gap: 1.2rem;
+
+          .cta-input {
+            width: $w-full;
+          }
+
+          .btn {
+            width: $w-full;
+          }
+        }
+
+        .cta-error {
+          padding-left: 0.25rem;
+        }
+      }
+    }
+
+    .footer {
+      padding: 14rem 0 $space-3;
+
+      .footer-brand {
+        padding-top: $space-3;
+      }
+
+      .footer-inner {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-contacts {
+        padding: $space-0;
+      }
+
+      .footer-links {
+        padding: $space-0;
+        grid-auto-flow: row;
+        grid-template-rows: none;
+        grid-template-columns: 1fr;
+        row-gap: 0.9rem;
+
+        ul {
+          display: block;
+          display: grid;
+          gap: $space-1;
+        }
+      }
+    }
+  }
+
+  .footer-social {
+    padding: $space-0;
+  }
+}

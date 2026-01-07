@@ -1,0 +1,46 @@
+//colors
+$navy-850: hsl(217, 28%, 15%); //intro and email sign up background
+$navy-900: hsl(218, 28%, 13%); //main background
+$navy-950: hsl(216, 53%, 9%); //footer background
+$navy-800: hsl(219, 30%, 18%); //testimonials background
+$teal-200: hsl(176, 68%, 64%); //inside call-to-action gradient
+$cyan-500: hsl(198, 60%, 50%); //inside call-to-action gradient
+$red-500: hsl(0, 100%, 63%); //error
+$white: hsl(0, 0%, 100%); //default
+$white-op: hsla(0, 0%, 100%, 0.78); //white with opacity
+
+//font weight
+$fw-400: 400;
+$fw-700: 700;
+
+//font size
+$fs-sm: 13px;
+$fs-md: 15px;
+$fs-lrg: 48px;
+$fs-body: 14px;
+
+//font family
+$font-primary: "Raleway", sans-serif; //Headings, Cta's, Header Navigation
+$font-secondary: "Open Sans", sans-serif; //body
+
+//paddings, margins and gaps
+$space-0: 0;
+$space-1: 1rem;
+$space-2: 2rem;
+$space-3: 3rem;
+$space-4: 4rem;
+$space-5: 5rem;
+
+//width
+$w-s: 20%;
+$w-m: 40%;
+$w-l: 60%;
+$w-xl: 80%;
+$w-full: 100%;
+
+//height
+$vh-full: 100vh;
+$vh-s: 40vh;
+$vh-m: 80vh;
+$h-half: 50%;
+$h-full: 100%;

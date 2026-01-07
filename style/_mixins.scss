@@ -1,0 +1,58 @@
+@use "_variables" as *;
+
+//body-template
+@mixin body-template {
+  padding: 0;
+  margin: 0;
+  height: $h-full;
+  width: $w-full;
+  font-size: $fs-body;
+}
+
+//flex template
+@mixin flex-simple {
+  display: flex;
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+//grid template
+@mixin grid-simple {
+  display: grid;
+}
+
+@mixin grid-center {
+  display: grid;
+  place-items: center;
+}
+
+//button template
+@mixin btn-template {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  cursor: pointer;
+  border-radius: 999px;
+  font-family: $font-primary;
+  font-weight: $fw-700;
+  letter-spacing: 0.2px;
+  color: $white;
+  background: linear-gradient(90deg, $teal-200, $cyan-500);
+  box-shadow: 0 14px 28px hsla(0, 0%, 0%, 0.25);
+  padding: $space-1 4.4rem;
+  transition: transform 0.12s ease, filter 0.18s ease;
+
+  &:hover {
+    filter: brightness(1.15);
+  }
+
+  &:focus-visible {
+    outline: 2px solid $white-op;
+    outline-offset: 4px;
+  }
+}
